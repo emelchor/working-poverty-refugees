@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software, the paper and the source dataset separately."
+title: "Working poverty and refugees in five Middle Eastern host countries (1991–2021) — MATLAB replication and AR(1) sensitivity analysis"
+type: software
+authors:
+  - family-names: Melchor-Ferrer
+    given-names: Elías
+    affiliation: Universidad de Granada
+version: 1.0.0
+repository-code: "https://github.com/emelchor/working-poverty-refugees"
+license:
+  - MIT
+  - CC-BY-4.0

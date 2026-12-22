@@ -1,0 +1,39 @@
+{
+  "title": "Working poverty and refugees in five Middle Eastern host countries (1991–2021) — MATLAB replication and AR(1) sensitivity analysis",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Melchor-Ferrer, Elías",
+      "affiliation": "Universidad de Granada"
+    }
+  ],
+  "description": "MATLAB code, documentation and numerical reference outputs for Tables 1–3 of Alwrekiat, Mihi-Ramirez and Melchor-Ferrer (2023), Engineering Economics, 34(3), 351–365, https://doi.org/10.5755/j01.ee.34.3.33316. The workflow retrieves the separately archived public dataset (https://doi.org/10.5281/zenodo.7436115), verifies its SHA-256 checksum and analyses 155 observations for Egypt, Iraq, Jordan, Lebanon and Türkiye. It compares 91 printed statistics with recalculated values and reports separate sensitivity estimates under three AR(1) specifications. The baseline reproduces 86 values at printed precision. The significance of the refugee share in the extreme working poverty model depends on specification. Tested with MATLAB R2024b. MIT for original code and CC BY 4.0 for documentation and original outputs.",
+  "keywords": [
+    "Working poverty",
+    "Refugees",
+    "Labour market",
+    "Middle East",
+    "Panel data",
+    "Employment",
+    "Prais-Winsten",
+    "Autocorrelation",
+    "MATLAB",
+    "Reproducibility"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5755/j01.ee.34.3.33316",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.7436115",
+      "relation": "requires",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ]
+}
